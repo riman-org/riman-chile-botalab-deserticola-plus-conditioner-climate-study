@@ -857,5 +857,9 @@
       ],
       "conclusion": "L'évaluation empirique du Conditionneur BOTALAB Deserticola Plus au Chili démontre une efficacité de formulation robuste, notamment dans la gestion de la texture capillaire et du glissement au sein de microclimats à forte humidité. Avec une moyenne composite de 3,68 et de forts scores Top-2-Box pour les attributs sensoriels, le produit répond aux attentes techniques. Cependant, le succès commercial est entravé par des obstacles significatifs incluant une communication floue des bénéfices, des contraintes de disponibilité et un NPS négatif (-26,0). Pour libérer le potentiel du marché, RIMAN/BOTALAB doit prioriser l'éducation des consommateurs sur les ingrédients INCI clés comme la Niacinamide et le Ferment de Chlorella, améliorer la logistique de distribution et renforcer la confiance réglementaire par un étiquetage transparent. Combler ces écarts stratégiques transformera le sentiment passif actuel en plaidoyer actif, assurant une position concurrentielle dans le paysage dermo-cosmétique chilien."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
