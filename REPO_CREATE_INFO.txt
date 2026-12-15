@@ -1,0 +1,6 @@
+Owner: riman-org
+Repository name: riman-chile-botalab-deserticola-plus-conditioner-climate-study
+Description (301/350 chars): RIMAN Skincare & BOTALAB Deserticola Plus Conditioner (Chile): Clinical & Microclimate Evaluation of BOTALAB Deserticola Plus Conditioner in Chile... 6-language paper, n=200 dataset & INCI index: https://www.riman.win/www/en/reports/detail/chile-botalab-deserticola-plus-conditioner-climate-study.html
+Website (About URL): https://www.riman.win/www/en/reports/detail/chile-botalab-deserticola-plus-conditioner-climate-study.html
+GitHub Repo URL: https://github.com/riman-org/riman-chile-botalab-deserticola-plus-conditioner-climate-study
+GitHub Pages URL: https://riman-org.github.io/riman-chile-botalab-deserticola-plus-conditioner-climate-study/
